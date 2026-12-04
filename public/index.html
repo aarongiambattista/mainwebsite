@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Giambattista.io — Subdomain Directory &amp; Launchpad</title>
+  <meta name="description" content="Directory of live web applications, weather observatories, NFL analytics suites, consumer tools, and cloud mirrors hosted across Giambattista.io." />
+  <meta property="og:title" content="Giambattista.io — Subdomain Directory" />
+  <meta property="og:description" content="Explore active web applications, weather observatories, sports analytics, and cloud services across Giambattista.io." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.giambattista.io/" />
+  <link rel="canonical" href="https://www.giambattista.io/" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23090d16'/%3E%3Crect x='3' y='3' width='58' height='58' rx='11' fill='none' stroke='%2338bdf8' stroke-opacity='0.45' stroke-width='2'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='34' fill='%23f1f5f9'%3EG%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('giam-theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="/" class="brand" aria-label="Giambattista.io Home">
+        <span class="brand-mark" aria-hidden="true">G<span>.</span></span>
+        <span class="brand-text">
+          <strong>Giambattista.io</strong>
+          <small>www.giambattista.io</small>
+        </span>
+      </a>
+
+      <div class="topbar-actions">
+        <a
+          href="https://github.com/aarongiambattista/mainwebsite"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="topbar-repo-link"
+          title="View www.giambattista.io source on GitHub"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.92.58.1.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.98 10.98 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+          </svg>
+          <span>GitHub</span>
+        </a>
+        <span class="region-pill" title="Deployed on Azure Static Web Apps in Central US">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          Azure SWA &middot; Central US
+        </span>
+        <button id="themeToggle" class="theme-btn" type="button" aria-label="Switch color theme" title="Toggle dark / light theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-eyebrow">
+        <span class="mono-tag">*.giambattista.io</span>
+        <span class="divider-dot" aria-hidden="true">&bull;</span>
+        <span>DNS-Indexed Web Directory</span>
+      </div>
+      <h1 class="hero-title">Applications, observatories &amp; experiments across <em>Giambattista.io</em></h1>
+      <p class="hero-subtitle">
+        A central directory of live subdomain websites discovered via authoritative DNS&mdash;spanning hyperlocal weather stations, ADS-B aviation radar, multi-decade NFL analytics, consumer utilities, and enterprise portals.
+      </p>
+
+      <div class="stats-strip" role="list" aria-label="Domain overview">
+        <div class="stat-item" role="listitem">
+          <span class="stat-value" id="statPrimaryCount">17</span>
+          <span class="stat-label">Primary Live Sites</span>
+        </div>
+        <div class="stat-item" role="listitem">
+          <span class="stat-value" id="statMirrorCount">10</span>
+          <span class="stat-label">Cloud &amp; Container Mirrors</span>
+        </div>
+        <div class="stat-item" role="listitem">
+          <span class="stat-value">Azure + CF</span>
+          <span class="stat-label">Edge &amp; Cloud Hosting</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="controls-bar" aria-label="Search and filter subdomains">
+      <div class="search-wrap">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.3-4.3"></path>
+        </svg>
+        <input
+          id="searchInput"
+          type="search"
+          placeholder="Search subdomains, apps, or technologies…"
+          autocomplete="off"
+          aria-label="Search subdomains"
+        />
+        <kbd class="search-kbd" aria-hidden="true">/</kbd>
+      </div>
+
+      <div class="filter-pills" id="categoryFilters" role="group" aria-label="Filter by category">
+        <button type="button" class="pill active" data-category="all" aria-pressed="true">All</button>
+        <button type="button" class="pill" data-category="weather" aria-pressed="false">Weather &amp; Aviation</button>
+        <button type="button" class="pill" data-category="sports" aria-pressed="false">Sports &amp; Gaming</button>
+        <button type="button" class="pill" data-category="tools" aria-pressed="false">Tools &amp; Media</button>
+        <button type="button" class="pill" data-category="enterprise" aria-pressed="false">Enterprise &amp; AI</button>
+      </div>
+    </section>
+
+    <section class="directory-section" aria-labelledby="primaryHeading">
+      <div class="section-header">
+        <div>
+          <h2 id="primaryHeading">Primary Websites &amp; Portals</h2>
+          <p class="section-desc">Live web applications and dashboards verified active over HTTPS across <code>*.giambattista.io</code>.</p>
+        </div>
+        <span class="result-counter" id="primaryResultCount">17 sites</span>
+      </div>
+
+      <div class="card-grid" id="primaryGrid"></div>
+
+      <div class="empty-state" id="emptyState" hidden>
+        <p>No primary websites match your current filter.</p>
+        <button type="button" id="resetFiltersBtn" class="reset-btn">Reset search &amp; filters</button>
+      </div>
+    </section>
+
+    <section class="directory-section" id="mirrorsSection" aria-labelledby="mirrorsHeading">
+      <div class="section-header">
+        <div>
+          <h2 id="mirrorsHeading">Multi-Cloud, Container &amp; Versioned Mirrors</h2>
+          <p class="section-desc">Live alternate deployments running across Azure Container Apps, Cloudflare Workers, and versioned Static Web Apps.</p>
+        </div>
+        <span class="result-counter" id="mirrorResultCount">10 endpoints</span>
+      </div>
+
+      <div class="compact-grid" id="mirrorsGrid"></div>
+    </section>
+
+    <section class="directory-section archive-section" id="otherDnsSection" aria-labelledby="otherDnsHeading">
+      <details class="dns-drawer" id="dnsDrawer">
+        <summary class="dns-drawer-summary">
+          <div class="drawer-title-group">
+            <h3 id="otherDnsHeading">Additional DNS-Registered Subdomains (APIs, Storage &amp; Dormant Endpoints)</h3>
+            <p>Backend REST APIs, non-HTTP game/file services, Cloudflare R2 storage buckets, and currently offline tunnel hostnames in DNS.</p>
+          </div>
+          <span class="drawer-badge" id="otherDnsCount">22 records</span>
+        </summary>
+        <div class="dns-table-grid" id="otherDnsGrid"></div>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <span class="brand-foot">www.giambattista.io</span>
+        <span class="footer-sep" aria-hidden="true">&middot;</span>
+        <span>Hosted on Azure Static Web Apps (Central US)</span>
+      </div>
+      <div>
+        <span>Indexed via authoritative Cloudflare DNS</span>
+        <span class="footer-sep" aria-hidden="true">&middot;</span>
+        <a class="footer-repo-link" href="https://github.com/aarongiambattista/mainwebsite" target="_blank" rel="noopener noreferrer">Source on GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>
