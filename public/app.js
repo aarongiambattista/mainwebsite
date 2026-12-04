@@ -144,10 +144,10 @@
       url: 'https://mexicanda.giambattista.io',
       title: 'Mexican DA — Media Stream',
       category: 'tools',
-      platform: 'Cloudflare Workers · R2',
+      platform: 'Cloudflare Workers',
       repoUrl: 'https://github.com/aarongiambattista/mexicanda',
       repoLabel: 'mexicanda',
-      description: 'Edge-hosted media endpoint streaming a direct MP4 video clip from Cloudflare Workers and R2 object storage.'
+      description: 'Edge-hosted media endpoint streaming a direct MP4 video clip from Cloudflare Workers static assets.'
     },
     {
       host: 'aptify.giambattista.io',
@@ -325,42 +325,6 @@
       url: 'https://files.giambattista.io',
       state: 'Dormant Tunnel',
       description: 'Cloudflare Tunnel hostname mapped for browser-based remote file sharing (currently unreachable).'
-    },
-    {
-      host: 'dprlovesuso.giambattista.io',
-      url: 'https://dprlovesuso.giambattista.io',
-      state: 'R2 Bucket',
-      description: 'Cloudflare R2 custom object-storage domain serving direct static media assets.'
-    },
-    {
-      host: 'evan.giambattista.io',
-      url: 'https://evan.giambattista.io',
-      state: 'R2 Bucket',
-      description: 'Cloudflare R2 custom object-storage domain for hosted media files.'
-    },
-    {
-      host: 'gianni.giambattista.io',
-      url: 'https://gianni.giambattista.io',
-      state: 'R2 Bucket',
-      description: 'Cloudflare R2 custom object-storage domain mapped to the cascarano bucket.'
-    },
-    {
-      host: 'isdainmexico.giambattista.io',
-      url: 'https://isdainmexico.giambattista.io',
-      state: 'R2 Bucket',
-      description: 'Cloudflare R2 custom object-storage domain for direct media assets.'
-    },
-    {
-      host: 'jonesylovesthebills.giambattista.io',
-      url: 'https://jonesylovesthebills.giambattista.io',
-      state: 'R2 Bucket',
-      description: 'Cloudflare R2 custom object-storage domain for Bills-themed shared media.'
-    },
-    {
-      host: 'miguel.giambattista.io',
-      url: 'https://miguel.giambattista.io',
-      state: 'R2 Bucket',
-      description: 'Cloudflare R2 custom object-storage domain for hosted media assets.'
     },
     {
       host: 'ai.giambattista.io',
